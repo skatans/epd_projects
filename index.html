@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Ink Display Preview</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>E-Ink Display Preview</h1>
+    </header>
+
+    <section class="stage">
+      <img id="preview" alt="E-Ink preview">
+    </section>
+
+  </main>
+
+  <script>
+    const preview = document.querySelector('#preview');
+
+    function refreshPreview() {
+      preview.src = '/uploads/preview.png?v=' + Date.now();
+    }
+
+    setInterval(refreshPreview, 1000);
+  </script>
+</body>
+</html>
